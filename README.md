@@ -153,6 +153,13 @@ yarn test:unit
 4. Restrict `ALLOWED_ORIGINS` to the exact origins of your deployed frontend. API requests must include an allowed `Origin`/`Referer`; requests without one are rejected. Allowed origins receive CORS preflight responses, and the mint route additionally enforces a contract allowlist and a per-client rate limit.
 5. Do not expose provider credentials through `NEXT_PUBLIC_MAINNET_RPC_URL`; use a public endpoint or move RPC access behind your own server proxy.
 
+## Documentation
+
+- [Contributing](CONTRIBUTING.md)
+- [Security](SECURITY.md)
+- [Operations](docs/operations.md)
+- [Architecture](docs/architecture.md)
+
 ## Contributing
 
 Issues and pull requests are welcome. Keep Next.js Pages Router conventions, add tests for pure helpers where practical, and never commit real credentials.
