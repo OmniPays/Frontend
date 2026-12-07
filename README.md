@@ -119,8 +119,11 @@ Enable **Preferences → Allow experimental mode** in Freighter, then fund your 
 | `yarn build` | Create a production build. |
 | `yarn start` | Serve the production build. |
 | `yarn lint` | Run Next.js ESLint checks. |
+| `yarn lint:fix` | Auto-fix ESLint issues where possible. |
+| `yarn typecheck` | Run TypeScript checks without emitting files. |
 | `yarn test` | Run Cypress end-to-end tests in Chrome (requires a running app). |
 | `yarn test:unit` | Run Vitest unit tests for pure helpers. |
+| `yarn check` | Run lint, typecheck, and unit tests. |
 | `yarn format` | Format TypeScript/TSX sources with Prettier. |
 | `yarn cy:run` | Alias for the Cypress suite. |
 | `yarn cy:run:w` | Run only the wallet connection spec. |
