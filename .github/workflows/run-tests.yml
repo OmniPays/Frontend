@@ -33,6 +33,9 @@ jobs:
       - name: Run unit tests
         run: yarn test:unit
 
+      - name: Typecheck
+        run: yarn typecheck
+
       - name: Build app
         run: yarn build
 
