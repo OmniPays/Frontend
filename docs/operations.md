@@ -3,6 +3,7 @@
 ## Health check
 
 - `GET /api/health` returns service status and timestamp for uptime monitors.
+- `GET /api/ready` reports basic configuration readiness for backend/API integration.
 
 ## Environment safety
 
