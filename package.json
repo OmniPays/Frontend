@@ -13,6 +13,7 @@
     "lint": "next lint",
     "lint:fix": "next lint --fix",
     "typecheck": "tsc --noEmit",
+    "check": "yarn lint && yarn typecheck && yarn test:unit",
     "format": "prettier --write \"{src,pages,cypress}/**/*.{ts,tsx}\"",
     "cy:run": "cypress run --browser chrome",
     "cy:run:w": "cypress run --spec cypress/e2e/connectWallet.test.ts"
