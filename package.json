@@ -11,6 +11,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "lint:fix": "next lint --fix",
+    "typecheck": "tsc --noEmit",
     "format": "prettier --write \"{src,pages,cypress}/**/*.{ts,tsx}\"",
     "cy:run": "cypress run --browser chrome",
     "cy:run:w": "cypress run --spec cypress/e2e/connectWallet.test.ts"
