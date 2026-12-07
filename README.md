@@ -41,6 +41,8 @@ For local Next.js development:
 
 ```bash
 cp .env.local.example .env.local
+# or
+cp .env.example .env.local
 ```
 
 For a production-like build:
