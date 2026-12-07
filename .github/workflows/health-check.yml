@@ -1,9 +1,10 @@
-name: Health endpoint smoke
+name: API route smoke
 
 on:
   pull_request:
     paths:
       - 'pages/api/health.ts'
+      - 'pages/api/ready.ts'
       - '.github/workflows/health-check.yml'
 
 jobs:
@@ -16,4 +17,4 @@ jobs:
           node-version: '20.18.0'
           cache: 'yarn'
       - run: yarn install --frozen-lockfile
-      - run: node -e "require('fs').accessSync('pages/api/health.ts')"
+      - run: node -e "require('fs').accessSync('pages/api/health.ts'); require('fs').accessSync('pages/api/ready.ts')"
