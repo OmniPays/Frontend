@@ -6,6 +6,13 @@ export const SUPPORTED_PROTOCOLS = ['soroswap', 'phoenix', 'aqua', 'sdex'] as co
 export type SupportedNetwork = (typeof SUPPORTED_NETWORKS)[number];
 export type SupportedProtocol = (typeof SUPPORTED_PROTOCOLS)[number];
 
+export function getAllowedOrigins(): string[] {
+  return (process.env.ALLOWED_ORIGINS ?? '')
+    .split(',')
+    .map((origin) => origin.trim().replace(/\/$/, ''))
+    .filter(Boolean);
+}
+
 const LOCAL_ORIGINS = new Set(['http://localhost:3000', 'http://127.0.0.1:3000']);
 
 export function getQueryValue(value: string | string[] | undefined): string | undefined {
