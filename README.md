@@ -2,8 +2,10 @@
 
 [![CI](https://github.com/OmniPays/Frontend/actions/workflows/run-tests.yml/badge.svg)](https://github.com/OmniPays/Frontend/actions/workflows/run-tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js&logoColor=white)](package.json)
+[![Node.js](https://img.shields.io/badge/node-20.x-339933?logo=node.js&logoColor=white)](#prerequisites)
 
-OmniPays Frontend is the Next.js 14 (Pages Router) web interface for the OmniPays decentralized exchange on Stellar/Soroban. It provides swap and liquidity flows across Soroban AMMs and Stellar classic paths, with Freighter wallet integration, an optional routing API, and test-token minting for non-production networks.
+OmniPays Frontend is the Next.js 14 (Pages Router) web interface for the OmniPays decentralized exchange on Stellar/Soroban. It provides swap and liquidity flows across Soroban AMMs and Stellar classic paths, with Freighter wallet integration, optional routing API support, and test-token minting for non-production networks.
 
 This repository was previously maintained as `soroswap/frontend`; the current source of truth is `OmniPays/Frontend`.
 
