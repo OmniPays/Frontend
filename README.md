@@ -28,6 +28,20 @@ Requests to the external routing backend go through `pages/api/pairs.ts` and `pa
 - [Freighter](https://www.freighter.app/) browser wallet, with experimental mode enabled for local networks
 - A funded Stellar account (friendbot for local/test networks)
 
+## Environment variables
+
+| Variable | Scope | Purpose |
+| --- | --- | --- |
+| `NEXT_PUBLIC_DEFAULT_NETWORK` | Public | Default network (`testnet`/`mainnet`) |
+| `NEXT_PUBLIC_BACKEND_URL` | Public | Backend/API base URL used by UI features |
+| `NEXT_PUBLIC_SOROSWAP_BACKEND_URL` | Public | Soroswap backend URL for routing data |
+| `NEXT_PUBLIC_SOROSWAP_BACKEND_API_KEY` | Public | Public API key when required by client-side calls |
+| `SOROSWAP_API_URL` | Server | Server-side routing backend URL for API proxies |
+| `SOROSWAP_API_KEY` | Server | Server-side routing backend key (never expose publicly) |
+| `ALLOWED_ORIGINS` | Server | Comma-separated CORS allowlist for API routes |
+
+See `.env.example` and `.env.local.example` for the full list.
+
 ## Getting started
 
 ### 1. Clone
