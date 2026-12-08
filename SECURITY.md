@@ -20,3 +20,5 @@ Include:
 - `NEXT_PUBLIC_*` variables are exposed to browsers; keep secrets server-only.
 - `TEST_TOKENS_ADMIN_SECRET_KEY` and `SOROSWAP_API_KEY` must only be configured in server environments.
 - Rotate credentials immediately if accidental exposure is suspected.
+- Never expose `SOROSWAP_API_KEY` or mint/admin secrets in `NEXT_PUBLIC_*` variables.
+- Validate and restrict CORS origins for API routes.
