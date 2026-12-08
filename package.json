@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "packageManager": "yarn@1.22.22",
+  "description": "OmniPays decentralized exchange frontend for Stellar/Soroban.",
   "scripts": {
     "test": "cypress run --browser chrome",
     "test:unit": "vitest run",
