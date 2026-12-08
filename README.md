@@ -9,6 +9,12 @@ OmniPays Frontend is the Next.js 14 (Pages Router) web interface for the OmniPay
 
 This repository was previously maintained as `soroswap/frontend`; the current source of truth is `OmniPays/Frontend`.
 
+## Documentation
+
+- [Docs index](docs/README.md)
+- [Contributing](CONTRIBUTING.md)
+- [Security](SECURITY.md)
+
 ## Architecture
 
 - `pages/` — Next.js Pages Router entry points. UI pages live here, and `pages/api/` holds server-only API routes that proxy backend calls and sign test-token mints.
